@@ -9,8 +9,7 @@ on:
         type: string
 
 permissions:
-  actions: write
-  contents: write
+  contents: read
 
 concurrency:
   group: create-release-tag
@@ -21,6 +20,9 @@ jobs:
     name: Verify main and create immutable tag
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      actions: write
+      contents: write
     environment:
       name: github-release
     steps:
