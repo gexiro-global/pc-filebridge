@@ -21,4 +21,4 @@ This page is an evidence index, not a certification. Automated checks, attestati
 - GitHub Dependabot alerts, Secret Protection, and Push protection are enabled.
 - Container deployments pin Node.js and the tunnel runtime by immutable OCI digest and pass an image vulnerability gate checking unreviewed fixed High/Critical CVEs and reachable Go vulnerabilities (`docs/IMAGE_SECURITY.md`).
 - Release archives include CycloneDX SBOMs, `SHA256SUMS`, and GitHub build-provenance attestations (`docs/RELEASE_VERIFICATION.md`).
-- Live automated OpenSSF Scorecard results for `main` are published on the [official Scorecard viewer](https://scorecard.dev/viewer/?uri=github.com/gexiro-global/pc-filebridge). No OpenSSF Best Practices or SLSA level claim is made without separate completion and verification.
+- Live automated OpenSSF Scorecard results for `main` are published on the [official Scorecard viewer](https://scorecard.dev/viewer/?uri=github.com/gexiro-global/pc-filebridge). OpenSSF Best Practices Passing status is recorded at [project #18528](https://www.bestpractices.dev/projects/18528). No SLSA level claim is made without separate completion and verification.

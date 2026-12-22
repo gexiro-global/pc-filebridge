@@ -4,8 +4,9 @@
 [![CodeQL](https://github.com/gexiro-global/pc-filebridge/actions/workflows/codeql.yml/badge.svg)](https://github.com/gexiro-global/pc-filebridge/actions/workflows/codeql.yml)
 [![Release](https://github.com/gexiro-global/pc-filebridge/actions/workflows/release.yml/badge.svg)](https://github.com/gexiro-global/pc-filebridge/actions/workflows/release.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/gexiro-global/pc-filebridge/badge)](https://scorecard.dev/viewer/?uri=github.com/gexiro-global/pc-filebridge)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18528/badge)](https://www.bestpractices.dev/projects/18528)
 
-[Security and trust evidence](docs/SECURITY-TRUST.md) documents repository controls, container gates, and automated checks. No certification or badge level is claimed.
+[Security and trust evidence](docs/SECURITY-TRUST.md) documents repository controls, container gates, and automated checks. Self-reported [OpenSSF Best Practices (Passing)](https://www.bestpractices.dev/projects/18528) status does not certify or prove that software is vulnerability-free.
 
 PC FileBridge is a local Model Context Protocol (MCP) server built originally to give ChatGPT inside the chat interface (not just coding CLIs such as Codex) bounded, create-only access to operator-selected folders on a personal PC when no safe native ChatGPT file connector existed. Built on open MCP, it works with ChatGPT, Codex, and other compatible clients: it can read original bytes from allowed files in bounded chunks, extract text from supported documents, read text in supported encodings, and create new files or directories, and it cannot overwrite, append, rename, move, link, or delete.
 
