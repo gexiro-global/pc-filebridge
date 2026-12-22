@@ -1,7 +1,7 @@
 {
   "name": "pc-filebridge",
   "version": "0.2.5",
-  "description": "Shared filesystem MCP: full-file transfer, document review and create-only writes.",
+  "description": "Create-only local filesystem MCP server for ChatGPT in-chat and compatible MCP clients, with bounded reads and document review.",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
@@ -12,12 +12,20 @@
     "url": "https://github.com/gexiro-global/pc-filebridge/issues"
   },
   "keywords": [
+    "chatgpt",
+    "chatgpt-app",
+    "openai",
     "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "filesystem",
+    "local-files",
     "windows",
     "create-only",
-    "chatgpt",
-    "codex"
+    "document-review",
+    "sandbox",
+    "self-hosted",
+    "security"
   ],
   "files": [
     ".codex-plugin/",
