@@ -3,8 +3,11 @@
 [![CI](https://github.com/gexiro-global/pc-filebridge/actions/workflows/ci.yml/badge.svg)](https://github.com/gexiro-global/pc-filebridge/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/gexiro-global/pc-filebridge/actions/workflows/codeql.yml/badge.svg)](https://github.com/gexiro-global/pc-filebridge/actions/workflows/codeql.yml)
 [![Release](https://github.com/gexiro-global/pc-filebridge/actions/workflows/release.yml/badge.svg)](https://github.com/gexiro-global/pc-filebridge/actions/workflows/release.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/gexiro-global/pc-filebridge/badge)](https://scorecard.dev/viewer/?uri=github.com/gexiro-global/pc-filebridge)
 
-PC FileBridge is a local Model Context Protocol (MCP) server that gives ChatGPT, Codex, and other MCP clients bounded access to operator-selected folders. It can read original bytes from allowed files in bounded chunks, extract text from supported documents, read text in supported encodings, and create new files or directories. It cannot overwrite, append, rename, move, link, or delete.
+[Security and trust evidence](docs/SECURITY-TRUST.md) documents repository controls, container gates, and automated checks. No certification or badge level is claimed.
+
+PC FileBridge is a local Model Context Protocol (MCP) server built originally to give ChatGPT inside the chat interface (not just coding CLIs such as Codex) bounded, create-only access to operator-selected folders on a personal PC when no safe native ChatGPT file connector existed. Built on open MCP, it works with ChatGPT, Codex, and other compatible clients: it can read original bytes from allowed files in bounded chunks, extract text from supported documents, read text in supported encodings, and create new files or directories, and it cannot overwrite, append, rename, move, link, or delete.
 
 The create-only guarantee is enforced by the server. New files use operating-system exclusive create mode (`wx`), so an existing target returns `TARGET_EXISTS` and remains unchanged.
 
