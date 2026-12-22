@@ -44,7 +44,7 @@ test("a changed file cannot be silently mixed into a prior download", async () =
   await expect(policy.readFileChunk("reports", "report.txt", 4, 4, first.file_version)).rejects.toMatchObject({ code: "FILE_CHANGED" });
 });
 test("BOM-detected UTF-16 and multibyte UTF-8 survive page boundaries", async () => {
-  const { dir, policy } = await fixture(); const value = "Zażółć gęślą jaźń 😀 ".repeat(100);
+  const { dir, policy } = await fixture(); const value = "Zażółć gęślą jaźń \u{1F600} ".repeat(100);
   for (const [name, bytes] of [["utf8.txt", Buffer.from(value)], ["utf16.txt", Buffer.concat([Buffer.from([255,254]), Buffer.from(value, "utf16le")])]] as const) {
     await writeFile(path.join(dir, name), bytes);
     let offset = 0, all = "";
