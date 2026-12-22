@@ -61,7 +61,7 @@
   "scripts": {
     "build": "esbuild src/server.ts --bundle --external:zod --platform=node --format=esm --target=node22 --outfile=mcp/server.mjs --banner:js=\"#!/usr/bin/env node\" && esbuild src/document-worker.ts --bundle --external:pdfjs-dist/* --platform=node --format=esm --target=node22 --outfile=mcp/document-worker.mjs --minify-whitespace",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "vitest run test/filePolicy.test.ts test/fullFileAccess.test.ts",
+    "test": "vitest run test/filePolicy.test.ts test/filePolicy.fuzz.test.ts test/fullFileAccess.test.ts",
     "test:windows-8dot3": "vitest run test/windows-8dot3.integration.windows.test.ts",
     "test:mcp": "node scripts/mcp-smoke.mjs",
     "test:versions": "node scripts/version-consistency.mjs",
@@ -91,6 +91,7 @@
   "devDependencies": {
     "@types/node": "26.4.0",
     "esbuild": "0.28.2",
+    "fast-check": "5.0.1",
     "typescript": "7.0.2",
     "vitest": "4.1.12"
   }
